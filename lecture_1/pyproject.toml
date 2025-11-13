@@ -1,0 +1,4 @@
+[project]
+name = "lecture_1"
+version = "13.11.2025"
+dependencies = ["colorama"]
